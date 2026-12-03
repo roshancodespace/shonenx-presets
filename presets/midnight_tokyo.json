@@ -1,0 +1,63 @@
+{
+  "id": "midnight_tokyo_community",
+  "name": "Midnight Tokyo",
+  "description": "Neon-lit violet & magenta nightscape with frosted glass shell and editorial cards.",
+  "author": "@roshancodespace",
+  "version": 2,
+  "formFactor": "both",
+  "previewColors": [4290221302, 4294929863, 4279504420],
+  "themeMode": "dark",
+  "flexScheme": "custom",
+  "exclusiveScheme": "midnight_tokyo",
+  "themeVariant": "vibrant",
+  "useAmoled": false,
+  "useDynamic": false,
+  "blendLevel": 14,
+  "useGradients": true,
+  "gradientStyle": "radial",
+  "gradientDirection": "diagonalUp",
+  "gradientColorPair": "vibrantMix",
+  "gradientIntensity": 0.42,
+  "useNoiseOverlay": true,
+  "noiseOpacity": 0.04,
+  "uiRoundness": 18.0,
+  "fontScaleFactor": 1.0,
+  "uiScaleFactor": 1.0,
+  "swapColors": false,
+  "useImageColors": false,
+  "cardStyle": "neon",
+  "continueWatchingStyle": "editorial",
+  "continueReadingStyle": "editorial",
+  "episodeViewMode": "classic",
+  "homeHeaderStyle": "prominent",
+  "cardStyleWideModes": {
+    "cw_editorial": true,
+    "cr_editorial": true
+  },
+  "showCardRatings": true,
+  "showCardGenres": true,
+  "showCardYear": true,
+  "shell": {
+    "layoutMode": "floating",
+    "style": "frosted",
+    "navLabelMode": "selected",
+    "hugCurveRadius": 18.0,
+    "secondaryBranches": [0, 1, 2],
+    "primaryBar": {
+      "enabled": true,
+      "edge": "auto",
+      "modules": ["destinations", "downloads"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 48.0
+    },
+    "secondaryBar": {
+      "enabled": true,
+      "edge": "top",
+      "modules": ["profile", "greeting", "spacer", "selectables", "spacer", "actions"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 48.0
+    }
+  }
+}

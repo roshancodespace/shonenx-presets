@@ -1,0 +1,62 @@
+{
+  "id": "mobile_amoled_cinema",
+  "name": "Mobile AMOLED Cinema",
+  "description": "Pitch-black OLED theme with docked bottom pill bar and compact high-contrast cards.",
+  "author": "@roshancodespace",
+  "version": 2,
+  "formFactor": "mobile",
+  "previewColors": [4293200148, 4279900698, 4278190080],
+  "themeMode": "dark",
+  "flexScheme": "custom",
+  "exclusiveScheme": "netflix",
+  "themeVariant": "classic",
+  "useAmoled": true,
+  "useDynamic": false,
+  "blendLevel": 0,
+  "useGradients": false,
+  "gradientStyle": "linear",
+  "gradientDirection": "diagonalUp",
+  "gradientColorPair": "surfaceContainer",
+  "gradientIntensity": 0.35,
+  "useNoiseOverlay": false,
+  "noiseOpacity": 0.03,
+  "uiRoundness": 14.0,
+  "fontScaleFactor": 1.0,
+  "uiScaleFactor": 1.0,
+  "swapColors": false,
+  "useImageColors": false,
+  "cardStyle": "compact",
+  "continueWatchingStyle": "cinematic",
+  "continueReadingStyle": "compact",
+  "episodeViewMode": "classic",
+  "homeHeaderStyle": "minimal",
+  "cardStyleWideModes": {
+    "cw_cinematic": true
+  },
+  "showCardRatings": true,
+  "showCardGenres": false,
+  "showCardYear": true,
+  "shell": {
+    "layoutMode": "docked",
+    "style": "materialPill",
+    "navLabelMode": "selected",
+    "hugCurveRadius": 18.0,
+    "secondaryBranches": [0, 1, 2],
+    "primaryBar": {
+      "enabled": true,
+      "edge": "bottom",
+      "modules": ["destinations", "downloads"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 50.0
+    },
+    "secondaryBar": {
+      "enabled": true,
+      "edge": "top",
+      "modules": ["profile", "greeting", "spacer", "selectables", "actions"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 46.0
+    }
+  }
+}

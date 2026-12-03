@@ -1,0 +1,49 @@
+{
+  "name": "ShonenX Official Presets",
+  "description": "Community & official theme, card style, wallpaper, and app shell presets for ShonenX.",
+  "version": 1,
+  "presets": [
+    {
+      "id": "midnight_tokyo_community",
+      "name": "Midnight Tokyo",
+      "description": "Neon-lit violet & magenta nightscape with frosted glass shell and editorial cards.",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "both",
+      "previewColors": [
+        "0xFFB794F6",
+        "0xFFFF6EC7",
+        "0xFF140E24"
+      ],
+      "presetUrl": "presets/midnight_tokyo.json"
+    },
+    {
+      "id": "desktop_glass_rail",
+      "name": "Desktop Glass Rail",
+      "description": "Widescreen frosted left-rail shell with wide cinematic cards and subtle radial glow.",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "desktop",
+      "previewColors": [
+        "0xFF60A5FA",
+        "0xFF34D399",
+        "0xFF0A1416"
+      ],
+      "presetUrl": "presets/desktop_glass_rail.json"
+    },
+    {
+      "id": "mobile_amoled_cinema",
+      "name": "Mobile AMOLED Cinema",
+      "description": "Pitch-black OLED theme with docked bottom pill bar and compact high-contrast cards.",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "mobile",
+      "previewColors": [
+        "0xFFE50914",
+        "0xFF1A1A1A",
+        "0xFF000000"
+      ],
+      "presetUrl": "presets/mobile_amoled_cinema.json"
+    }
+  ]
+}

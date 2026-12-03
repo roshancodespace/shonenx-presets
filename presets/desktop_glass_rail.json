@@ -1,0 +1,63 @@
+{
+  "id": "desktop_glass_rail",
+  "name": "Desktop Glass Rail",
+  "description": "Widescreen frosted left-rail shell with wide cinematic cards and subtle radial glow.",
+  "author": "@roshancodespace",
+  "version": 2,
+  "formFactor": "desktop",
+  "previewColors": [4284507642, 4281652121, 4278850582],
+  "themeMode": "dark",
+  "flexScheme": "custom",
+  "exclusiveScheme": "arctic_aurora",
+  "themeVariant": "tonalSpot",
+  "useAmoled": false,
+  "useDynamic": false,
+  "blendLevel": 14,
+  "useGradients": true,
+  "gradientStyle": "linear",
+  "gradientDirection": "diagonalUp",
+  "gradientColorPair": "secondaryInfused",
+  "gradientIntensity": 0.36,
+  "useNoiseOverlay": false,
+  "noiseOpacity": 0.03,
+  "uiRoundness": 20.0,
+  "fontScaleFactor": 1.0,
+  "uiScaleFactor": 1.0,
+  "swapColors": false,
+  "useImageColors": false,
+  "cardStyle": "editorial",
+  "continueWatchingStyle": "editorial",
+  "continueReadingStyle": "editorial",
+  "episodeViewMode": "classic",
+  "homeHeaderStyle": "minimal",
+  "cardStyleWideModes": {
+    "cw_editorial": true,
+    "media_editorial": true
+  },
+  "showCardRatings": true,
+  "showCardGenres": true,
+  "showCardYear": true,
+  "shell": {
+    "layoutMode": "floating",
+    "style": "frosted",
+    "navLabelMode": "always",
+    "hugCurveRadius": 18.0,
+    "secondaryBranches": [0, 1, 2],
+    "primaryBar": {
+      "enabled": true,
+      "edge": "left",
+      "modules": ["logo", "destinations", "spacer", "downloads"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 56.0
+    },
+    "secondaryBar": {
+      "enabled": true,
+      "edge": "top",
+      "modules": ["profile", "greeting", "spacer", "selectables", "actions"],
+      "alignment": "spaceBetween",
+      "stackMode": "auto",
+      "thickness": 48.0
+    }
+  }
+}
