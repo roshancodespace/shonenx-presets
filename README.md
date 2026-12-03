@@ -7,7 +7,7 @@ This repository is built directly into ShonenX under **Settings → Theme → Pr
 ## Using Custom Repositories in ShonenX
 
 1. Open **Settings → Theme → Theme Presets → Repos**.
-2. Tap **+** and enter `owner/repo` (e.g. `roshancodespace/ShonenX-Presets`), a GitHub repo URL, or a direct `index.json` raw URL.
+2. Tap **+** and enter `owner/repo` (e.g. `roshancodespace/shonenx-presets`), a GitHub repo URL, or a direct `index.json` raw URL.
 3. Tap any preset and choose which sections to apply (**Theme & Colors**, **Background / Wallpaper**, **Card & List Styles**, **App Shell**).
 
 ## Contributing a Preset (PR Guide)

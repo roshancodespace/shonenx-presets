@@ -49,7 +49,7 @@
       "modules": ["destinations", "downloads"],
       "alignment": "spaceBetween",
       "stackMode": "auto",
-      "thickness": 48.0
+      "thickness": 56.0
     },
     "secondaryBar": {
       "enabled": true,
@@ -57,7 +57,7 @@
       "modules": ["profile", "greeting", "spacer", "selectables", "spacer", "actions"],
       "alignment": "spaceBetween",
       "stackMode": "auto",
-      "thickness": 48.0
+      "thickness": 56.0
     }
   }
 }

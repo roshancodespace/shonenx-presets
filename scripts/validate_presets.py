@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validates index.json and referenced preset files in ShonenX-Presets."""
+"""Validates index.json and referenced preset files in shonenx-presets."""
 
 import json
 import pathlib
