@@ -44,6 +44,21 @@
         "0xFF000000"
       ],
       "presetUrl": "presets/mobile_amoled_cinema.json"
+    },
+    {
+      "id": "one_piece_posters",
+      "name": "One Piece Posters",
+      "description": "Dark One Piece-inspired dashboard with poster wallpaper, expressive media cards, and a floating Material pill navigation shell.",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "mobile",
+      "previewColors": [
+        "0xFFE0E0E0",
+        "0xFF9E9E9E",
+        "0xFF0E1415"
+      ],
+      "previewImageUrl": "previews/one_piece_posters.png",
+      "presetUrl": "presets/one_piece_posters.sxtheme"
     }
   ]
 }
