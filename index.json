@@ -4,48 +4,6 @@
   "version": 1,
   "presets": [
     {
-      "id": "midnight_tokyo_community",
-      "name": "Midnight Tokyo",
-      "description": "Neon-lit violet & magenta nightscape with frosted glass shell and editorial cards.",
-      "author": "@roshancodespace",
-      "version": 2,
-      "formFactor": "both",
-      "previewColors": [
-        "0xFFB794F6",
-        "0xFFFF6EC7",
-        "0xFF140E24"
-      ],
-      "presetUrl": "presets/midnight_tokyo.json"
-    },
-    {
-      "id": "desktop_glass_rail",
-      "name": "Desktop Glass Rail",
-      "description": "Widescreen frosted left-rail shell with wide cinematic cards and subtle radial glow.",
-      "author": "@roshancodespace",
-      "version": 2,
-      "formFactor": "desktop",
-      "previewColors": [
-        "0xFF60A5FA",
-        "0xFF34D399",
-        "0xFF0A1416"
-      ],
-      "presetUrl": "presets/desktop_glass_rail.json"
-    },
-    {
-      "id": "mobile_amoled_cinema",
-      "name": "Mobile AMOLED Cinema",
-      "description": "Pitch-black OLED theme with docked bottom pill bar and compact high-contrast cards.",
-      "author": "@roshancodespace",
-      "version": 2,
-      "formFactor": "mobile",
-      "previewColors": [
-        "0xFFE50914",
-        "0xFF1A1A1A",
-        "0xFF000000"
-      ],
-      "presetUrl": "presets/mobile_amoled_cinema.json"
-    },
-    {
       "id": "one_piece_posters",
       "name": "One Piece Posters",
       "description": "Dark One Piece-inspired dashboard with poster wallpaper, expressive media cards, and a floating Material pill navigation shell.",
@@ -59,6 +17,36 @@
       ],
       "previewImageUrl": "previews/one_piece_posters.png",
       "presetUrl": "presets/one_piece_posters.sxtheme"
+    },
+    {
+      "id": "end4_dots_mobile",
+      "name": "End4-Dots (Mobile)",
+      "description": "End-4 Dots default wallpaper for mobile",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "mobile",
+      "previewColors": [
+        "0xFFEBB5ED",
+        "0xFFD7BFD5",
+        "0xFF1F1920"
+      ],
+      "previewImageUrl": "previews/end4_dots_mobile.png",
+      "presetUrl": "presets/end4_dots_mobile.sxtheme"
+    },
+    {
+      "id": "end4_dots_desktop",
+      "name": "End-4 Dots (Desktop)",
+      "description": "End-4 Dots Default wallpaper for Desktop",
+      "author": "@roshancodespace",
+      "version": 2,
+      "formFactor": "desktop",
+      "previewColors": [
+        "0xFFEBB5ED",
+        "0xFFD7BFD5",
+        "0xFF1F1920"
+      ],
+      "previewImageUrl": "previews/end4_dots_desktop.png",
+      "presetUrl": "presets/end4_dots_desktop.sxtheme"
     }
   ]
 }
