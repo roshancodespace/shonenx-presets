@@ -1,0 +1,105 @@
+name: Import Preset from Issue
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: "Issue number to import"
+        required: true
+        type: number
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  import-preset:
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.label.name == 'approved' &&
+       contains(github.event.issue.labels.*.name, 'preset-submission'))
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      ISSUE_NUMBER: ${{ github.event.inputs.issue_number || github.event.issue.number }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Import preset & validate
+        id: import
+        run: |
+          set -euo pipefail
+          LOG="$(mktemp)"
+          if ! python3 scripts/import_preset_issue.py --issue "$ISSUE_NUMBER" --repo "${{ github.repository }}" 2>&1 | tee "$LOG"; then
+            {
+              echo "Could not automatically import this preset submission:"
+              echo '```'
+              tail -n 30 "$LOG"
+              echo '```'
+            } | gh issue comment "$ISSUE_NUMBER" --repo "${{ github.repository }}" --body-file -
+            exit 1
+          fi
+          if ! python3 scripts/validate_presets.py 2>&1 | tee "$LOG"; then
+            {
+              echo "Preset imported but failed validation:"
+              echo '```'
+              tail -n 40 "$LOG"
+              echo '```'
+            } | gh issue comment "$ISSUE_NUMBER" --repo "${{ github.repository }}" --body-file -
+            exit 1
+          fi
+
+      - name: Create Pull Request
+        env:
+          PRESET_ID: ${{ steps.import.outputs.preset_id }}
+          PRESET_NAME: ${{ steps.import.outputs.preset_name }}
+          PRESET_AUTHOR: ${{ steps.import.outputs.author }}
+          PRESET_FORM_FACTOR: ${{ steps.import.outputs.form_factor }}
+          PRESET_PATH: ${{ steps.import.outputs.preset_path }}
+          PREVIEW_PATH: ${{ steps.import.outputs.preview_path }}
+          HAS_WALLPAPER: ${{ steps.import.outputs.has_wallpaper }}
+        run: |
+          set -euo pipefail
+          BRANCH="preset/${PRESET_ID}-issue-${ISSUE_NUMBER}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$BRANCH"
+          git add index.json "$PRESET_PATH"
+          if [ -n "$PREVIEW_PATH" ] && [ -f "$PREVIEW_PATH" ]; then
+            git add "$PREVIEW_PATH"
+          fi
+          git commit -m "feat: add ${PRESET_NAME} preset (#${ISSUE_NUMBER})"
+          git push -u origin "$BRANCH" --force
+
+          BODY="$(printf '%s\n' \
+            "Automated preset import from #${ISSUE_NUMBER} submitted by ${PRESET_AUTHOR}." \
+            "" \
+            "- **Preset ID:** \`${PRESET_ID}\`" \
+            "- **Form Factor:** \`${PRESET_FORM_FACTOR}\`" \
+            "- **Has Wallpaper:** \`${HAS_WALLPAPER}\`" \
+            "- **File:** \`${PRESET_PATH}\`" \
+            "" \
+            "Closes #${ISSUE_NUMBER}")"
+
+          PR_URL="$(gh pr create \
+            --repo "${{ github.repository }}" \
+            --base main \
+            --head "$BRANCH" \
+            --title "feat: add ${PRESET_NAME} preset" \
+            --body "$BODY")"
+
+          gh issue comment "$ISSUE_NUMBER" \
+            --repo "${{ github.repository }}" \
+            --body "Your preset passed validation! Opened Pull Request: ${PR_URL}"
