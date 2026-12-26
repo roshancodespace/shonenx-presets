@@ -16,7 +16,8 @@
         "0xFF0E1415"
       ],
       "previewImageUrl": "previews/one_piece_posters.png",
-      "presetUrl": "presets/one_piece_posters.sxtheme"
+      "presetUrl": "presets/one_piece_posters.sxtheme",
+      "hasWallpaper": true
     },
     {
       "id": "end4_dots_mobile",
@@ -31,7 +32,8 @@
         "0xFF1F1920"
       ],
       "previewImageUrl": "previews/end4_dots_mobile.png",
-      "presetUrl": "presets/end4_dots_mobile.sxtheme"
+      "presetUrl": "presets/end4_dots_mobile.sxtheme",
+      "hasWallpaper": true
     },
     {
       "id": "end4_dots_desktop",
@@ -46,7 +48,8 @@
         "0xFF1F1920"
       ],
       "previewImageUrl": "previews/end4_dots_desktop.png",
-      "presetUrl": "presets/end4_dots_desktop.sxtheme"
+      "presetUrl": "presets/end4_dots_desktop.sxtheme",
+      "hasWallpaper": true
     }
   ]
 }

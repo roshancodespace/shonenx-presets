@@ -26,6 +26,7 @@ This repository is built directly into ShonenX under **Settings → Theme → Pr
   "author": "@your_github",
   "version": 2,
   "formFactor": "both",
+  "hasWallpaper": true,
   "previewColors": ["0xFF3D5AFE", "0xFF00E676", "0xFF1E1E2E"],
   "previewImageUrl": "previews/your_preset_id.png",
   "presetUrl": "presets/your_preset_id.sxtheme"
@@ -37,4 +38,4 @@ This repository is built directly into ShonenX under **Settings → Theme → Pr
 - `"desktop"` — Designed for wide screens / desktop layouts
 - `"both"` — Looks great on both mobile and desktop
 
-5. Open a Pull Request! CI will automatically validate `index.json` and your preset file.
+5. Open a Pull Request! CI (`scripts/validate_presets.py`) automatically validates `index.json`, `.sxtheme` integrity & embedded wallpapers, metadata/ID consistency, enum values, shell schema (`containers`), file size limits, and orphaned files.
