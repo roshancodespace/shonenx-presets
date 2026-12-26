@@ -10,6 +10,13 @@ This repository is built directly into ShonenX under **Settings → Theme → Pr
 2. Tap **+** and enter `owner/repo` (e.g. `roshancodespace/shonenx-presets`), a GitHub repo URL, or a direct `index.json` raw URL.
 3. Tap any preset and choose which sections to apply (**Theme & Colors**, **Background / Wallpaper**, **Card & List Styles**, **App Shell**).
 
+## Submitting a Preset from Your Phone (No PR Needed)
+
+1. Export your preset from ShonenX (**Export .sxtheme** or **Copy JSON**).
+2. Open a new [**Submit Preset** issue](https://github.com/roshancodespace/shonenx-presets/issues/new?template=submit_preset.yml).
+3. Fill in the name, description, and form factor, then attach your `.sxtheme` (or paste JSON) and an optional screenshot.
+4. Once a maintainer adds the `approved` label, a GitHub Action automatically compresses the preview, validates the preset, and opens a Pull Request crediting you.
+
 ## Contributing a Preset (PR Guide)
 
 1. Export your preset from ShonenX:

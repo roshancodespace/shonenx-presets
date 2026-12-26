@@ -1,0 +1,70 @@
+name: Submit Preset
+description: Share a ShonenX theme preset from phone or desktop — no Git or PR needed!
+title: "[Preset]: "
+labels: ["preset-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for sharing your preset with the **ShonenX** community!
+        Once a maintainer reviews and adds the `approved` label, a bot will automatically optimize your preview, validate your preset, and open a Pull Request crediting your GitHub username.
+
+  - type: input
+    id: preset_name
+    attributes:
+      label: Preset Name
+      description: Display name shown in the ShonenX preset gallery.
+      placeholder: Midnight Sakura
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Short description of the look, colors, and layout.
+      placeholder: Soft sakura dark theme with frosted floating pill navigation.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: form_factor
+    attributes:
+      label: Form Factor
+      description: Which screen size is this preset designed for?
+      options:
+        - mobile
+        - desktop
+        - both
+    validations:
+      required: true
+
+  - type: textarea
+    id: preset_file
+    attributes:
+      label: Preset File (.sxtheme or .json)
+      description: |
+        Tap the **attach files** icon (or drag & drop) to upload your exported `.sxtheme` or `.json` file.
+        *(For lightweight JSON presets without a `.sxtheme`, you may also paste the JSON inside a ```json code block.)*
+      placeholder: Attach your .sxtheme file here...
+    validations:
+      required: true
+
+  - type: textarea
+    id: preview_image
+    attributes:
+      label: Preview Screenshot
+      description: Recommended! Attach a screenshot of ShonenX using this preset. It will be automatically compressed.
+      placeholder: Attach a PNG/JPG/WebP screenshot here...
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Submission Checklist
+      options:
+        - label: I created this preset (or have permission to share it) and agree to distribute it under the repository's MIT License.
+          required: true
+        - label: I tested this preset locally in ShonenX.
+          required: true
